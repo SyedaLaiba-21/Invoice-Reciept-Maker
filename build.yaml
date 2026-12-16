@@ -1,0 +1,8 @@
+# build.yaml - Drift codegen configuration
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          sql:
+            dialect: sqlite
